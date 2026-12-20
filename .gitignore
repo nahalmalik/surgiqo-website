@@ -24,3 +24,12 @@
 # OS
 .DS_Store
 Thumbs.db
+
+# Private configuration and database backups
+/config/database.php
+/admin/includes/registration-config.php
+/surgiqo_db.sql
+
+# Allow upload security rules
+!/uploads/products/.htaccess
+!/uploads/catalogues/.htaccess
